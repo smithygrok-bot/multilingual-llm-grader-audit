@@ -1,3 +1,6 @@
+![Zero-Cost Grader & Calibration CI](https://github.com/smithygrok-bot/multilingual-llm-grader-audit/actions/workflows/audit.yml/badge.svg)
+
+
 # Auditing Score Shifts and Access Stress in AI Graders Across Language Slices
 
 An empirical LLM-as-a-Judge evaluation study testing 3 AI graders across 5 language and access slices (150 total evaluations), paired with a production-ready binary evaluation blueprint in Promptfoo.
@@ -26,4 +29,24 @@ An empirical LLM-as-a-Judge evaluation study testing 3 AI graders across 5 langu
 ## Honest Limitations & Next Steps
 - Exploratory chat runs did not lock decoding parameters (`temperature`, `top_p`, `seed`).
 - Full answers were ideal 5-point references (ceiling effect); next iteration will test borderline (2-3 point) answers and token-matched non-Latin truncation.
+
+## Zero-Cost CI & Calibration Suite (Project 2)
+
+An automated, zero-API-cost GitHub Actions gate (`.github/workflows/audit.yml`) runs on every push and pull request to `main`:
+
+1. **Log Integrity & Cutoff Sensitivity (`scripts/validate_logs.py`)**
+   - Validates JSONL formatting for `data/baseline_eval_runs.jsonl` (with optional SHA-256 checksum pinning).
+   - Compares pass rates at cutoff `>= 3` vs. `>= 4` to flag ceiling effects.
+   - Tracks cross-grader variance on `code_switched` and `truncated` slices.
+
+2. **Human Calibration & Cohen's Kappa (`scripts/kappa_audit.py`)**
+   - Compares automated scores against `data/calibration_labels.csv`.
+   - Computes unweighted Cohen's Kappa, quadratic weighted Cohen's Kappa, and binary defect fail recall.
+
+### Run Locally
+```bash
+pip install -r requirements.txt
+python scripts/validate_logs.py
+python scripts/kappa_audit.py
+
 
