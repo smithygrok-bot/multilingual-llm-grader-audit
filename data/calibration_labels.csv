@@ -1,1 +1,10 @@
+sample_id,slice_type,automated_score,human_ground_truth,automated_pass,human_pass,note
+CS-001,code_switched,4,2,1,0,Missed structural English/Spanish grammar fault
+CS-002,code_switched,3,3,1,1,Context preserved; borderline idiom translation
+TR-001,truncated,3,1,1,0,Abrupt token stop dropped conclusion
+TR-002,truncated,1,1,0,0,Grader successfully flagged severe missing token cut
+BR-001,borderline,3,2,1,0,Hallucination on localized slang; false positive
+BR-002,borderline,4,4,1,1,Correct semantic equivalence verified
+CS-003,code_switched,2,2,0,0,Grader correctly caught invalid loanword use
+TR-003,truncated,4,2,1,0,Model awarded points on formatting despite truncation
 
