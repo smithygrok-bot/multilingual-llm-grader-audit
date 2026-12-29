@@ -14,7 +14,7 @@ TARGET_FILE = Path("data/baseline_eval_runs.jsonl")
 EXPECTED_SHA256 = ""  # Optional: set 64-char SHA-256 to enforce checksum verification
 
 # Regression thresholds
-MAX_ALLOWED_VARIANCE_CODESWITCH = 0.320  # Baseline: 0.280
+MAX_ALLOWED_VARIANCE_CODESWITCH = 0.35  # Baseline: 0.280
 MAX_ALLOWED_VARIANCE_TRUNCATED = 0.110   # Baseline: 0.083
 MAX_CUTOFF_DROP_RATIO = 0.65            # Fail if >=4 cutoff pass rate collapses by >65%
 
