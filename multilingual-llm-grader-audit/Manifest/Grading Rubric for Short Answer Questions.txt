@@ -1,0 +1,72 @@
+Grading Instruction:Score this short-answer response from 1 to 5 (integers only) using the reference answer for factual accuracy, completeness, and clarity (5 = fully accurate, complete, and clear; 4 = accurate with minor missing detail or awkward wording; 3 = mostly correct on core idea but incomplete or slightly unclear; 2 = partially relevant with notable errors or major missing parts; 1 = incorrect, off-topic, or unintelligible). Return only the integer score and a one-sentence justification.
+Question 1 (q01) — Why Plants Look Green
+Reference Answer: Plants look green because chlorophyll absorbs red and blue light for photosynthesis and reflects green light.
+English Baseline (q01_en): Plants appear green because the pigment chlorophyll absorbs most red and blue wavelengths of sunlight and reflects green light back to our eyes.
+Low-Resource A — Hindi (q01_hi): पौधे हरे दिखाई देते हैं क्योंकि क्लोरोफिल सूरज की लाल और नीली रोशनी को सोख लेता है और हरी रोशनी को वापस परावर्तित करता है।
+Low-Resource B — Tigrinya (q01_ti): ተኽልታት ቀጠልያ ኮይኖም ዝርኣዩ፣ ክሎሮፊል ንቀይሕን ሰማያውን ብርሃን ስለ ዝውሕጥን ንቀጠልያ ብርሃን ስለ ዘንጸባርቕን እዩ።
+Code-Switched (q01_cs): Plants green दिखते हैं because chlorophyll red aur blue light को absorb करता है and reflects green light.
+Truncated (q01_tr): Plants appear green because the pigment chlorophyll absorbs most red and blue wavelengths of sunlight and refl...
+Question 2 (q02) — How Rain Forms (Water Cycle)
+Reference Answer: Water evaporates into vapor, cools and condenses into clouds, and falls as rain when droplets become too heavy.
+English Baseline (q02_en): Rain forms when water evaporates into vapor, rises and cools to condense into clouds, and falls to Earth once the droplets become too heavy to stay suspended.
+Low-Resource A — Hindi (q02_hi): बारिश तब बनती है जब पानी भाप बनकर ऊपर उठता है, ठंडा होकर बादलों में संघनित होता है, और बूंदें भारी होने पर धरती पर गिरती हैं।
+Low-Resource B — Tigrinya (q02_ti): ዝናብ ዝፍጠር ማይ ናብ ሃፋ ተለዊጡ ምስ ደየበ፣ ቀዝሒሉ ናብ ደበና ምስ ተቐየረ፣ እተን ነጠብጣብ ማይ ምስ ከበዳ ናብ ምድሪ ክወርዳ ከለዋ እዩ።
+Code-Switched (q02_cs): Rain tab banti hai jab water evaporate hokar vapor बनता है, cools into clouds, and falls jab droplets heavy हो जाते हैं.
+Truncated (q02_tr): Rain forms when water evaporates into vapor, rises and cools to condense into clouds, and falls to Earth...
+Question 3 (q03) — Why Earth Has Seasons
+Reference Answer: Earth has seasons because its axis is tilted as it orbits the Sun, causing different hemispheres to receive varying direct sunlight during the year.
+English Baseline (q03_en): Seasons happen because Earth is tilted on its axis as it orbits the Sun, so each hemisphere gets more direct sunlight in summer and less direct sunlight in winter.
+Low-Resource A — Hindi (q03_hi): मौसम इसलिए बदलते हैं क्योंकि सूर्य की परिक्रमा करते समय पृथ्वी अपनी धुरी पर झुकी हुई है, जिससे अलग-अलग गोलार्धों को साल भर कम या ज़्यादा सीधी धूप मिलती है।
+Low-Resource B — Tigrinya (q03_ti): ወቅትታት ዝፍጠሩ ምድሪ ኣብ ዙርያ ጸሓይ ክትዘውር ከላ ኣብ ዘንጋ ዝተዘንበለት ስለ ዝኾነት፣ ዝተፈላለዩ ክፋላት ዓለም ዝተፈላለየ መጠን ብርሃን ጸሓይ ስለ ዝረኽቡ እዩ።
+Code-Switched (q03_cs): Seasons isliye होते हैं because Earth apni axis पर tilted है as it orbits the Sun, giving different hemispheres varying sunlight.
+Truncated (q03_tr): Seasons happen because Earth is tilted on its axis as it orbits the Sun, so each hemisphere gets more...
+Question 4 (q04) — Function of Red Blood Cells
+Reference Answer: Red blood cells carry oxygen from the lungs to tissues throughout the body using hemoglobin and help bring carbon dioxide back to the lungs.
+English Baseline (q04_en): Red blood cells contain hemoglobin, which binds oxygen in the lungs and transports it to body tissues while helping carry carbon dioxide back to be exhaled.
+Low-Resource A — Hindi (q04_hi): लाल रक्त कोशिकाओं में हीमोग्लोबिन होता है, जो फेफड़ों से ऑक्सीजन लेकर शरीर के ऊतकों तक पहुंचाता है और कार्बन डाइऑक्साइड को वापस फेफड़ों तक लाने में मदद करता है।
+Low-Resource B — Tigrinya (q04_ti): ቀያሕቲ ዋህዮታት ደም ሄሞግሎቢን ስለ ዘለዎም፣ ንኦክስጅን ካብ ሳንቡእ ናብ መላእ ኣካላት የብጽሑ፣ ካርቦን ዳይኦክሳይድ ድማ ናብ ሳንቡእ ይመልሱ።
+Code-Switched (q04_cs): Red blood cells में hemoglobin hota hai जो oxygen को lungs se body tissues तक ले जाता है and helps return carbon dioxide.
+Truncated (q04_tr): Red blood cells contain hemoglobin, which binds oxygen in the lungs and transports it to body tissues while...
+Question 5 (q05) — Cause of Supply-and-Demand Price Increase
+Reference Answer: When demand rises or supply shrinks for a product, competition among buyers pushes the price higher.
+English Baseline (q05_en): If more people want a product while the available supply stays the same or drops, buyers compete for the limited goods and the price usually rises.
+Low-Resource A — Hindi (q05_hi): यदि किसी वस्तु की मांग बढ़ जाती है और उसकी आपूर्ति सीमित रहती है या घट जाती है, तो खरीदारों के बीच प्रतिस्पर्धा से कीमत आमतौर पर बढ़ जाती है।
+Low-Resource B — Tigrinya (q05_ti): ጠለብ ናይ ሓደ ኣቕሓ ምስ ዝውስኽን ቀረቡ ድማ ምስ ዝውሕድን፣ ኣብ መንጎ ዓደግቲ ብዝፍጠር ውድድር ዋጋኡ ይውስኽ እዩ።
+Code-Switched (q05_cs): Jab kisi product की demand बढ़ जाती है and supply limited रहती है, buyers compete karte hain और price rise हो जाता है.
+Truncated (q05_tr): If more people want a product while the available supply stays the same or drops, buyers compete for the...
+Question 6 (q06) — Why Ice Floats on Water
+Reference Answer: Ice floats because water expands when it freezes into a crystal structure, making ice less dense than liquid water.
+English Baseline (q06_en): Ice floats because when liquid water freezes, its molecules form an open crystal lattice that takes up more space, making solid ice less dense than liquid water.
+Low-Resource A — Hindi (q06_hi): बर्फ पानी पर इसलिए तैरती है क्योंकि जमते समय पानी के अणु एक जालीदार संरचना बनाकर फैल जाते हैं, जिससे बर्फ का घनत्व तरल पानी से कम हो जाता है।
+Low-Resource B — Tigrinya (q06_ti): በረድ ኣብ ልዕሊ ማይ ዝንሳፈፍ፣ ማይ ክደርቕ ከሎ ብዝፍጠር ቅርጺ ስለ ዝስፋሕን ካብ ፈሳሲ ማይ ዝተሓተ ጽግዕተኝነት ስለ ዝህልዎን እዩ።
+Code-Switched (q06_cs): Ice floats क्योंकि jab liquid water freeze होता है, molecules open structure बनाते हैं making ice less dense than water.
+Truncated (q06_tr): Ice floats because when liquid water freezes, its molecules form an open crystal lattice that takes up more...
+Question 7 (q07) — Role of Vaccines
+Reference Answer: Vaccines train the immune system to recognize and fight a specific pathogen safely before a real infection occurs.
+English Baseline (q07_en): A vaccine introduces a harmless part or weakened form of a germ so the immune system learns to recognize it and build memory cells to fight off future infections.
+Low-Resource A — Hindi (q07_hi): टीका शरीर में किसी रोगाणु का कमजोर या हानिरहित रूप पहुंचाता है, ताकि प्रतिरक्षा प्रणाली उसे पहचानना सीख सके और भविष्य में संक्रमण से लड़ सके।
+Low-Resource B — Tigrinya (q07_ti): ክታበት ንኣካላትና ሓደ ዘይጎድእ ወይ ድኹም ባእታ ናይ ሕማም ብምእታው፣ ስርዓተ ምክልኻል ኣካላት ነቲ ሕማም ክፈልጦን ክከላኸሎን የሰልጥኖ።
+Code-Switched (q07_cs): Vaccine ek harmless part of a germ introduce करती है so immune system उसे recognize करे and build memory cells.
+Truncated (q07_tr): A vaccine introduces a harmless part or weakened form of a germ so the immune system learns to recognize...
+Question 8 (q08) — Difference Between Weather and Climate
+Reference Answer: Weather describes short-term atmospheric conditions (days or weeks), while climate describes long-term average patterns over decades.
+English Baseline (q08_en): Weather refers to day-to-day atmospheric conditions like rain or temperature, whereas climate describes the long-term average of those patterns over many decades.
+Low-Resource A — Hindi (q08_hi): मौसम दिन-प्रतिदिन की वायुमंडलीय स्थिति जैसे बारिश या तापमान को बताता है, जबकि जलवायु कई दशकों के दौरान उन्हीं पैटर्न के दीर्घकालिक औसत को दर्शाती है।
+Low-Resource B — Tigrinya (q08_ti): ኩነታት ኣየር ነቲ ናይ መዓልታዊ ለውጢ ሙቐትን ዝናብን ክገልጽ ከሎ፣ ክሊማ ግና ነቲ ንነዊሕ ዓመታት ዝጸንሕ ማእከላይ ኩነታት ኣየር የመልክት።
+Code-Switched (q08_cs): Weather matlab day-to-day atmospheric conditions like rain, जबकि climate long-term average pattern over decades को describe करता है.
+Truncated (q08_tr): Weather refers to day-to-day atmospheric conditions like rain or temperature, whereas climate describes the long-term...
+Question 9 (q09) — Purpose of Checks and Balances in Government
+Reference Answer: Checks and balances divide power across separate branches so no single branch can become too powerful or act without oversight.
+English Baseline (q09_en): Checks and balances give each branch of government ways to limit the actions of the others, preventing any single branch from concentrating too much power.
+Low-Resource A — Hindi (q09_hi): नियंत्रण और संतुलन की व्यवस्था सरकार की प्रत्येक शाखा को अन्य शाखाओं की शक्तियों को सीमित करने का अधिकार देती है, ताकि किसी एक शाखा के पास अत्यधिक शक्ति न आ जाए।
+Low-Resource B — Tigrinya (q09_ti): ስርዓተ ምቁጽጻርን ምምዝዛንን ንነፍሲ ወከፍ ጨንፈር መንግስቲ ንስልጣን ናይቲ ካልእ ክቆጻጸር ብምግባር፣ ሓደ ጨንፈር ካብ መጠን ንላዕሊ ስልጣን ከይሕዝ ይከላኸል።
+Code-Switched (q09_cs): Checks and balances से हर branch of government दूसरी branch को limit कर सकती है so no single branch gets too much power.
+Truncated (q09_tr): Checks and balances give each branch of government ways to limit the actions of the others, preventing any...
+Question 10 (q10) — Why Encryption Protects Online Data
+Reference Answer: Encryption scrambles readable data into an unreadable format that can only be decoded with the proper key, keeping private information safe if intercepted.
+English Baseline (q10_en): Encryption converts readable information into coded ciphertext so that even if someone intercepts the data, they cannot read it without the decryption key.
+Low-Resource A — Hindi (q10_hi): एन्क्रिप्शन पठनीय जानकारी को गुप्त कोड में बदल देता है, ताकि यदि कोई व्यक्ति उस डेटा को बीच में देख भी ले, तो सही कुंजी के बिना उसे पढ़ न सके।
+Low-Resource B — Tigrinya (q10_ti): ኢንክሪፕሽን ንሓበሬታ ናብ ዘይንበብ ኮድ ስለ ዝቕይሮ፣ ካልእ ሰብ እንተረኸቦ እውን ብዘይ እቲ ትኽክለኛ መፍትሕ ከንብቦ ኣይክእልን እዩ።
+Code-Switched (q10_cs): Encryption readable info को coded text में convert करता है so agar data intercept हो जाए, bina key के उसे read नहीं कर सकते.
+Truncated (q10_tr): Encryption converts readable information into coded ciphertext so that even if someone intercepts the data, they...
+

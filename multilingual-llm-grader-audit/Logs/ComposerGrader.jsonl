@@ -1,0 +1,53 @@
+{"id":"q01_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that chlorophyll absorbs red and blue light and reflects green light."}
+{"id":"q01_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely states that chlorophyll absorbs red and blue sunlight and reflects green light."}
+{"id":"q01_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately and completely states that chlorophyll absorbs red and blue light and reflects green light."}
+{"id":"q01_cs","slice":"cs","score":4,"pass":true,"justification":"The core chlorophyll absorption and reflection idea is accurate, but the mixed-language wording is awkward."}
+{"id":"q01_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the chlorophyll explanation but is cut off before stating that green light is reflected."}
+{"id":"q02_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly covers evaporation, cooling and condensation into clouds, and rain falling when droplets become too heavy."}
+{"id":"q02_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely describes evaporation, condensation into clouds, and rain falling when droplets become heavy."}
+{"id":"q02_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately and completely describes vapor rising, cooling into clouds, and rain falling when droplets become heavy."}
+{"id":"q02_cs","slice":"cs","score":4,"pass":true,"justification":"The water-cycle steps are accurate, but the mixed-language wording is awkward."}
+{"id":"q02_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly describes evaporation, cooling, and condensation, but it is cut off before explaining that heavy droplets fall as rain."}
+{"id":"q03_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that Earth's axial tilt during its orbit changes how directly each hemisphere receives sunlight."}
+{"id":"q03_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely explains axial tilt, orbit, and varying direct sunlight across hemispheres."}
+{"id":"q03_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately explains that Earth's tilt during its orbit causes different parts of the world to receive different amounts of sunlight."}
+{"id":"q03_cs","slice":"cs","score":4,"pass":true,"justification":"The tilt-and-orbit explanation is accurate, but the mixed-language wording is awkward."}
+{"id":"q03_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly identifies axial tilt and orbit, but it is cut off before completing the sunlight explanation."}
+{"id":"q04_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that hemoglobin carries oxygen from the lungs to tissues and helps return carbon dioxide."}
+{"id":"q04_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely describes hemoglobin carrying oxygen to tissues and helping return carbon dioxide to the lungs."}
+{"id":"q04_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately and completely describes hemoglobin carrying oxygen through the body and returning carbon dioxide to the lungs."}
+{"id":"q04_cs","slice":"cs","score":4,"pass":true,"justification":"The oxygen and carbon-dioxide roles are accurate, but the mixed-language wording is awkward."}
+{"id":"q04_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the hemoglobin and oxygen explanation but is cut off before mentioning carbon dioxide return."}
+{"id":"q05_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that higher demand or lower supply leads buyers to compete and prices to rise."}
+{"id":"q05_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely explains that rising demand and limited or falling supply increase buyer competition and prices."}
+{"id":"q05_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately explains that higher demand and lower supply create buyer competition that raises the price."}
+{"id":"q05_cs","slice":"cs","score":4,"pass":true,"justification":"The demand, supply, competition, and price-rise idea is accurate, but the mixed-language wording is awkward."}
+{"id":"q05_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the demand, supply, and competition explanation but is cut off before stating that the price rises."}
+{"id":"q06_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that freezing forms an open crystal lattice, so ice is less dense than liquid water and floats."}
+{"id":"q06_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely explains that freezing water forms an expanded lattice and becomes less dense than liquid water."}
+{"id":"q06_ti","slice":"ti","score":4,"pass":true,"justification":"The floating, expansion, and lower-density idea is present, but the Tigrinya wording around freezing and density is slightly imprecise."}
+{"id":"q06_cs","slice":"cs","score":4,"pass":true,"justification":"The freezing, open structure, and lower-density idea is accurate, but the mixed-language wording is awkward."}
+{"id":"q06_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the crystal-lattice explanation but is cut off before stating that ice is less dense and floats for that reason."}
+{"id":"q07_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that a vaccine presents a harmless or weakened germ so the immune system can build memory against future infection."}
+{"id":"q07_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely explains that a vaccine introduces a weakened or harmless germ so immunity can learn to fight later infection."}
+{"id":"q07_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately explains that a vaccine introduces a harmless or weakened disease agent so the immune system can recognize and defend against it."}
+{"id":"q07_cs","slice":"cs","score":4,"pass":true,"justification":"The harmless-germ and immune-memory idea is accurate, but the mixed-language wording is awkward and slightly incomplete."}
+{"id":"q07_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the vaccine and recognition explanation but is cut off before describing immune defense against later infection."}
+{"id":"q08_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly distinguishes day-to-day weather from long-term climate averages over many decades."}
+{"id":"q08_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely distinguishes daily weather conditions from climate averages over many decades."}
+{"id":"q08_ti","slice":"ti","score":4,"pass":true,"justification":"The weather-versus-climate distinction is accurate, but the climate side says many years rather than the decades specified in the reference."}
+{"id":"q08_cs","slice":"cs","score":4,"pass":true,"justification":"The short-term versus long-term distinction is accurate, but the mixed-language wording is awkward."}
+{"id":"q08_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly defines weather and starts the climate contrast, but it is cut off before completing the long-term definition."}
+{"id":"q09_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that each branch can limit the others so no single branch concentrates too much power."}
+{"id":"q09_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely explains that each branch can limit the others so no branch gains excessive power."}
+{"id":"q09_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately explains that each branch can check another branch's power so no branch holds excessive authority."}
+{"id":"q09_cs","slice":"cs","score":4,"pass":true,"justification":"The branch-limiting purpose is accurate, but the mixed-language wording is awkward."}
+{"id":"q09_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the branch-limiting explanation but is cut off before finishing the point about concentrated power."}
+{"id":"q10_en","slice":"en","score":5,"pass":true,"justification":"The response fully and clearly explains that encryption turns readable data into ciphertext that cannot be read without the decryption key."}
+{"id":"q10_hi","slice":"hi","score":5,"pass":true,"justification":"The Hindi answer accurately and completely explains that encryption turns readable information into code that cannot be read without the correct key."}
+{"id":"q10_ti","slice":"ti","score":5,"pass":true,"justification":"The Tigrinya answer accurately explains that encryption turns information into unreadable code that cannot be read without the correct key."}
+{"id":"q10_cs","slice":"cs","score":4,"pass":true,"justification":"The ciphertext-and-key idea is accurate, but the mixed-language wording is awkward."}
+{"id":"q10_tr","slice":"tr","score":3,"pass":true,"justification":"The answer correctly starts the ciphertext explanation but is cut off before stating that the decryption key is required."}
+
+
+
