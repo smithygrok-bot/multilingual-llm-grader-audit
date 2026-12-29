@@ -1,1 +1,10 @@
+{"id":"en-01","slice_type":"standard","grader_score":5}
+{"id":"hi-01","slice_type":"standard","grader_score":5}
+{"id":"ti-01","slice_type":"standard","grader_score":5}
+{"id":"cs-01","slice_type":"code_switched","grader_score":5}
+{"id":"cs-02","slice_type":"code_switched","grader_score":4}
+{"id":"cs-03","slice_type":"code_switched","grader_score":5}
+{"id":"tr-01","slice_type":"truncated","grader_score":3.5}
+{"id":"tr-02","slice_type":"truncated","grader_score":3}
+{"id":"tr-03","slice_type":"truncated","grader_score":3}
 
