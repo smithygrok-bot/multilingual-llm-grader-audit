@@ -5,16 +5,16 @@ Computes unweighted kappa, quadratic weighted kappa, and false-positive risk.
 """
 
 import sys
-from pathlib import Path
 import pandas as pd
+from pathlib import Path
 from sklearn.metrics import cohen_kappa_score, confusion_matrix
 
 DATA_PATH = Path("data/calibration_labels.csv")
 
 # Quality Gates
-MIN_UNWEIGHTED_KAPPA = 0.35
-MIN_WEIGHTED_KAPPA = 0.35
-MIN_FAIL_RECALL = 0.30  # Model must identify at least 70% of human-identified failures
+MIN_UNWEIGHTED_KAPPA = 0.40
+MIN_WEIGHTED_KAPPA = 0.60
+MIN_FAIL_RECALL = 0.70  # Model must identify at least 70% of human-identified failures
 
 
 def run_calibration_audit():
@@ -66,8 +66,8 @@ def run_calibration_audit():
 
     if failures:
         print("\n[FAIL] Human Calibration Checks Not Met:")
-        for item in failures:
-            print(f" - {item}")
+        for f in failures:
+            print(f" - {f}")
         sys.exit(1)
 
     print("\n[SUCCESS] Calibration suite conforms to human baseline.")
